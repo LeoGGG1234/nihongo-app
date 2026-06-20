@@ -1,0 +1,14 @@
+[
+  {
+    "id": "grammar-は-です",
+    "pattern": "〜は〜です",
+    "meaning": "A is B",
+    "chineseExplanation": "# 〜は〜です\n\n## 📖 含义\n- **中文**：「A 是 B」。日语中最基本的判断句式。\n- **English**：A is B. The most basic declarative sentence pattern in Japanese.\n\n## 🏗️ 句式结构\n- [名詞A] + は + [名詞B] + です\n\n## 📝 例句\n- **日**：私は学生です。\n- **読**：わたしはがくせいです。\n- **中**：我是学生。\n- **英**：I am a student.\n\n- **日**：これは本です。\n- **読**：これはほんです。\n- **中**：这是书。\n- **英**：This is a book.\n\n## 🇨🇳 中文母语者注意\n中文是 SVO 语序（主语-动词-宾语），日语是 SOV 语序（主语-宾语-动词）。「です」作为判断词（类似中文的「是」），必须放在句末。\n\n中文：我 [是] 学生\n日语：私 は 学生 [です]\n      ↑        ↑      ↑\n     主语    宾语   判断词(动词在句末!)\n\n## 🔗 关联语法点",
+    "englishExplanation": "",
+    "difficulty": "N5",
+    "relatedPoints": [
+      "〜は〜じゃありません",
+      "〜は〜ですか"
+    ]
+  }
+]

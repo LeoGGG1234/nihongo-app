@@ -1,0 +1,28 @@
+[
+  {
+    "id": "vocab-勉強",
+    "kanji": "勉強",
+    "kana": "べんきょう",
+    "romanji": "benkyou",
+    "englishDefinitions": [],
+    "chineseDefinitions": [],
+    "partsOfSpeech": [
+      "noun",
+      "suru-verb"
+    ],
+    "jlptLevel": "N5",
+    "isCommon": false,
+    "tags": [
+      "vocab",
+      "common",
+      "study"
+    ],
+    "exampleSentences": [],
+    "falseFriend": {
+      "chineseWord": "勉强",
+      "chineseMeaning": "reluctant / to force",
+      "note": "中文「勉强」表示不情愿或勉强做某事，日语「勉強」则完全相反，是「努力学习」的意思！这是中日汉字假朋友中最经典的例子。"
+    },
+    "pitchAccent": 0
+  }
+]
